@@ -72,13 +72,14 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
 .flow{display:flex;gap:5px;flex-wrap:wrap;margin-top:12px}
 .flow span{font-size:12.5px;font-weight:700;padding:4px 10px;white-space:nowrap;border-radius:999px;background:#6b4226;color:#fff}
 .stage small{margin-top:24px;color:#fff;font-size:14px;max-width:min(380px,60%)}
-@media(max-width:560px){.stage{align-items:center}.ticket{width:100%}.me{height:300px;left:50%;right:auto;transform:translateX(-50%)}.stage{padding:20px 20px 300px;min-height:0;border-radius:20px}.stage small{max-width:100%}}
+@media(max-width:640px){.stage{align-items:center}.ticket{width:100%;max-width:380px}.me{height:300px;left:50%;right:auto;transform:translateX(-50%)}.stage{padding:20px 20px 336px;min-height:0;border-radius:20px}.stage small{max-width:100%}}
 .stats{border-block:1px solid var(--line);padding:0 max(5vw,20px)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
 .stats div{padding:32px 0}
 .stats b{display:block;font:600 clamp(38px,4vw,48px)/1 "Playfair Display",Georgia,serif;color:var(--brown);margin-bottom:8px}
 .stats span{display:block;color:var(--soft);font-size:15px;line-height:1.45;max-width:24ch}
-@media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr)}.hero .copy{padding:8px 0 0}.stats .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats div{padding:24px 0}}
+@media(max-width:1260px){.hero{grid-template-columns:minmax(0,1fr)}.hero .copy{padding:8px 0 0}.stage{width:100%;max-width:720px}}
+@media(max-width:880px){.stats .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats div{padding:24px 0}}
 </style>
 <section class="hero" id="top" aria-labelledby="h1">
   <div class="copy">
