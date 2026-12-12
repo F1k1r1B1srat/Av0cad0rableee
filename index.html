@@ -77,7 +77,6 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
 .stats div{padding:22px 18px 22px 0}
 .stats b{display:block;font:600 clamp(36px,4.4vw,52px)/1 "Playfair Display",Georgia,serif;color:var(--brown)}
 .stats span{color:var(--soft);font-size:15px}
-.stats p{grid-column:1/-1;font-size:14px;color:var(--soft);padding-bottom:16px}
 @media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .copy{margin:0}.stats .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style>
 <section class="hero" id="top" aria-labelledby="h1">
@@ -99,11 +98,10 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
   </div>
 </section>
 <section class="stats" aria-label="QA record at Paceflow"><div class="wrap">
-  <div><b>19</b><span>of my bugs are now fixed</span></div>
+  <div><b>19</b><span>of my bugs at Paceflow are now fixed</span></div>
   <div><b>13</b><span>of my improvements are now live</span></div>
   <div><b>20</b><span>tickets I tested and checked</span></div>
   <div><b>3</b><span>fixes I made in the code myself</span></div>
-  <p>Paceflow, April to December 2026. I counted these from Git history and Linear. The real numbers may be higher.</p>
 </div></section>
 
 <style>
@@ -185,7 +183,6 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
 .role summary h3{font-size:19px}.role .org{color:var(--soft);font-size:15.5px;grid-column:1}
 .role .when{grid-column:2;grid-row:1/3;text-align:right;font-weight:700;color:var(--brown);font-size:15px;display:flex;align-items:center;gap:14px}
 .role ul{margin:0;padding:0 0 18px 20px;color:var(--soft)}.role li{margin:5px 0}
-.lane{height:6px;border-radius:3px;background:var(--blush);position:relative;margin-bottom:14px}.lane i{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--rose)}
 @media(max-width:560px){.role summary{grid-template-columns:minmax(0,1fr)}.role .when{grid-column:1;grid-row:auto;justify-content:space-between;text-align:left}}
 </style>
 <section class="band exp" id="experience" aria-labelledby="h-exp">
@@ -198,12 +195,8 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
 
 <style>
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.about dl{margin:24px 0 0;display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);border-top:1px solid var(--line)}
+.about dl{margin:0;display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);border-top:1px solid var(--line)}
 .about dt,.about dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}.about dt{color:var(--soft)}.about dd{font-weight:600}
-.how{list-style:none;padding:0;margin:20px 0 0;counter-reset:n}
-.how li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:10px 0}
-.how li::before{counter-increment:n;content:counter(n);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blush);color:var(--brown);font-weight:700}
-.how b{display:block}.how span{color:var(--soft);font-size:15.5px}
 .skills{grid-column:1/-1}
 .skills .tabs{margin:14px 0 16px}
 .taglist{display:flex;flex-wrap:wrap;gap:8px}
@@ -212,7 +205,7 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
 .wave{display:flex;align-items:flex-end;gap:4px;height:34px;margin-bottom:10px}.wave i{flex:1;border-radius:3px;background:linear-gradient(var(--rose),var(--brown))}
 .wave i:nth-child(1){height:40%}.wave i:nth-child(2){height:75%}.wave i:nth-child(3){height:55%}.wave i:nth-child(4){height:100%}.wave i:nth-child(5){height:65%}.wave i:nth-child(6){height:85%}.wave i:nth-child(7){height:45%}.wave i:nth-child(8){height:70%}.wave i:nth-child(9){height:35%}
 .paint{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:12px}
-.extra{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.extra{grid-column:1/-1;align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
 .extra article{border:1px solid var(--line);border-radius:18px;padding:18px}
 .extra b{display:block;font:italic 600 24px/1.1 "Playfair Display",Georgia,serif;color:var(--brown);margin-bottom:6px}
 .extra p{color:var(--soft);font-size:15.5px}
@@ -224,21 +217,14 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
     <div>
       <h2 id="h-about">About</h2>
       <p class="lede">I'm a QA engineer and junior Power Platform developer. I finished my Computer Science degree at HiLCoE in October 2026. I'm also an artist.</p>
+    </div>
+    <div>
       <dl>
         <dt>Looking for</dt><dd>QA Engineer or Junior Power Platform Developer</dd>
         <dt>Work type</dt><dd>Remote</dd>
         <dt>Time zone</dt><dd>UTC+3. My day overlaps with the European workday.</dd>
         <dt>Now</dt><dd>Associate Product Developer &amp; QA Engineer, Paceflow</dd>
       </dl>
-    </div>
-    <div>
-      <h3 style="font-size:22px">How I test</h3>
-      <ol class="how">
-        <li><span><b>Learn the flow</b>I use the feature like a real user. I read what it should do.</span></li>
-        <li><span><b>Try to break it</b>I try unusual cases, wrong input and paths nobody planned for.</span></li>
-        <li><span><b>Report it clearly</b>I log the steps, what should happen, what really happens, and proof in the team's tracker.</span></li>
-        <li><span><b>Verify the fix</b>I test the fix again. Then I check that nothing else broke.</span></li>
-      </ol>
     </div>
     <div class="skills">
       <h3 style="font-size:22px">Skills</h3>
@@ -256,7 +242,6 @@ header .btn{min-height:40px;padding:0 18px;font-size:15px}
     <div class="extra">
       <article><b>1 of 60</b><p>I was chosen from more than 340 applicants for the HSIL Hackathon 2026. The Health Systems Innovation Lab at Harvard T.H. Chan School of Public Health ran it. I worked in Team Apex during the 48-hour event.</p></article>
       <article><b>Ambassador</b><p>IDEEZA, since February 2026. In March 2026, IDEEZA recognised me in its Gateway Challenge for leading online co-building sessions. IDEEZA also featured me in its interview series.</p></article>
-      <article><b>Mentor</b><p>As a volunteer, I mentor female students in databases, networking and web development.</p></article>
       <article class="art"><img class="paint" src="asset/img/art-canvas.webp" alt="Fikir’s acrylic canvas painting of a yellow Volkswagen Beetle on a golden road under swirling clouds" width="900" height="454" loading="lazy"><b>Artist</b><p>The Embassy of the Republic of Colombia in Ethiopia gave me an Artist Recognition Award in 2026. <a href="https://f1k1r1b1srat.github.io/My-Art-Portfolio-Website/">See my art gallery ↗</a></p></article>
     </div>
   </div>
@@ -298,7 +283,7 @@ footer .wrap{display:flex;gap:8px 24px;flex-wrap:wrap;justify-content:space-betw
 </style>
 <footer><div class="wrap">
   <span>© 2026 Fikir Bisrat</span>
-  <span>Everything here matches my résumé or my Paceflow QA record. Updated 12 December 2026 · No tracking</span>
+  <span>Updated 12 December 2026</span>
 </div></footer>
 
 <script>
@@ -320,7 +305,7 @@ document.getElementById('bugs').innerHTML=bugs.map(b=>`<div><b>${esc(b[0])}</b><
 
 const projects=[
  {k:"Paceflow · paid work",img:["asset/img/paceflow-tui-verdict.webp","The Verdict view of my prototype, with its keyboard keys. The numbers are sample data.",1600,913],t:"Terminal dashboard prototype",d:"I built the first version (prototype) of the terminal dashboard for Paceflow's open-source tool. I used HTML, CSS and JavaScript. The team's Rust version follows my design.",
-  n:[["4","report views"],["2","input modes: keys and mouse"]],s:["Prototype","4 report views: Verdict, Sessions, Delivery, Quality","Keyboard + mouse","Rust version follows it"],st:"HTML, CSS, JavaScript",
+  n:[["4","report views"]],s:["Prototype","4 report views: Verdict, Sessions, Delivery, Quality","Keyboard + mouse","Rust version follows it"],st:"HTML, CSS, JavaScript",
   l:[["Prototype repo","https://github.com/F1k1r1B1srat/terminal-design"],["Paceflow CLI (MIT)","https://github.com/PaceFlow/ai-engineering-analytics"]]},
  {k:"Training project",t:"Coffee Machine Ordering Solution",d:"Two Power Apps (canvas and model-driven) on Dataverse, in one solution. A Power Automate flow asks for approval and sends alerts in Teams.",
   n:[["3","tables"],["96","records"],["2","apps"]],s:["Dataverse tables","Canvas + model-driven apps","Business process flow","Approval flow","Teams alert"],st:"Power Apps, Power Fx, Dataverse, Power Automate, Teams",
@@ -346,7 +331,6 @@ document.getElementById('cards').innerHTML=projects.map(p=>`<article class="card
 </article>`).join('');
 
 const m=(y,mo)=>y*12+mo-1,start=m(2022,10),end=m(2026,12),span=end-start;
-const pos=(a,b)=>`left:${(a-start)/span*100}%;width:${(b-a+1)/span*100}%`;
 const roles=[
  {t:"Associate Product Developer & QA Engineer",o:"Paceflow · Remote, full-time",w:"Apr 2026 – Present",a:m(2026,4),b:end-1,open:true,
   p:["I test each release from start to end: the web app, the backend and the marketing website. The product pulls data from 6 tools: Jira, Linear, ClickUp, GitHub, Bitbucket and Slack.","I log bugs and ideas in Linear with clear steps and proof. At least 19 of my bugs are fixed, and at least 13 of my improvements are live.","I tested and checked at least 20 tickets. One report went from 52 requests to 1. The website's main image went from 1.9 MB to 20–51 KB on the live site.","I fixed 3 issues in the code myself. I also built the prototype of the terminal dashboard for Paceflow's open-source tool."]},
@@ -359,7 +343,6 @@ const roles=[
 ];
 document.getElementById('roles').innerHTML=roles.map(r=>`<details class="role"${r.open?' open':''}>
  <summary><h3>${esc(r.t)}</h3><span class="org">${esc(r.o)}</span><span class="when">${esc(r.w)}<span class="more" aria-hidden="true"></span></span></summary>
- <div class="lane" aria-hidden="true"><i style="${pos(r.a,r.b)}"></i></div>
  <ul>${r.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
 </details>`).join('');
 
